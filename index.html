@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Block Blast 5x5 Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="main-menu" class="screen">
+        <h1>BLOCK 5x5</h1>
+        <button id="play-btn">MULAI GAME</button>
+    </div>
+
+    <div id="game-screen" class="screen hidden">
+        <div class="score-board">Skor: <span id="score">0</span></div>
+        <div id="grid" class="grid"></div>
+        <div class="piece-selection">
+            <div id="slot-0" class="piece-slot"></div>
+            <div id="slot-1" class="piece-slot"></div>
+            <div id="slot-2" class="piece-slot"></div>
+        </div>
+        <div id="drag-preview" class="drag-preview hidden"></div>
+
+        <div id="overlay" class="overlay hidden">
+            <div id="message-box">
+                <h2 id="status-text"></h2>
+                <button onclick="location.reload()">MAIN LAGI</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
